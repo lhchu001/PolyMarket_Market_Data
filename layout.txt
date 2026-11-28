@@ -1,0 +1,60 @@
+PolyMarket Market Data/
+├── README.md
+├── LICENSE
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── .gitignore
+├── .gitattributes
+│
+├── .github/
+│   ├── workflows/
+│   │   └── ci.yml
+│   └── pull_request_template.md
+│
+├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── TESTING.md
+│   └── DEPLOYMENT.md
+│
+├── images/
+│   ├── polymarket_market_data_p1.jpy
+│   ├── polymarket_market_data_p2.jpy
+│   ├── polymarket_market_data_p3.jpy
+│   ├── polymarket_market_data_p4.jpy
+│   └── polymarket_market_data_p5.jpy
+│
+├── backend/
+│   ├── .env                         # Local only; do not commit
+│   ├── .env.example                 # New; commit this
+│   ├── requirements.txt
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── config.py
+│   │   ├── models.py
+│   │   ├── gamma.py
+│   │   ├── polymarket.py
+│   │   ├── main.py
+│   │   ├── market_data.py
+│   │   └── dashboard.py
+│   └── tests/
+│       └── test_market_data.py      # New
+│
+└── frontend/
+    ├── package.json
+    ├── package-lock.json            # Commit for reproducible npm installs
+    ├── index.html
+    ├── vite.config.ts
+    ├── eslint.config.js
+    ├── tsconfig.json
+    ├── tsconfig.app.json
+    ├── tsconfig.node.json
+    ├── public/                     # Optional static assets
+    └── src/
+        ├── main.tsx
+        ├── App.tsx
+        ├── types.ts
+        ├── useLiveMarkets.ts
+        ├── TokenDetails.tsx
+        ├── dashboard.css
+        └── token-details.css

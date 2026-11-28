@@ -1,0 +1,15 @@
+Backend:
+uvicorn app.main:app --reload --port 8000
+python -m uvicorn app.dashboard:app --reload --port 8000
+
+Verify:
+http://localhost:8000/health
+http://localhost:8000/api/events
+
+http://localhost:8000/docs
+GET /api/tokens/{token_id}/book
+GET /api/tokens/{token_id}/history
+
+Frontend:
+npm run dev
+http://localhost:5173

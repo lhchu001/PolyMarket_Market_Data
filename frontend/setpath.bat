@@ -1,0 +1,1 @@
+set PATH=E:\Other\Nodejs;%PATH%
